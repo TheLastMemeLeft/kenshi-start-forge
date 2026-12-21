@@ -1,0 +1,67 @@
+[
+  {"name": "[Scenario] Wanted, with a Bonedog", "money": 300,
+   "animals": [{"animal": "Bonedog", "count": 1}],
+   "bounty": {"amount": 10000, "fuzz": 5000, "chance": 100, "factions": ["United Cities", "The Holy Nation"]},
+   "description": "One drifter, one bonedog and a large bounty in two nations."},
+
+  {"name": "[Scenario] Bandit Chief", "leader": "Dust Boss", "extras": {"min": 6, "max": 10, "as": "Dust Bandit"},
+   "relations": {"Dust Bandits": 100}, "money": 500,
+   "description": "You run your own band of Dust Bandits."},
+
+  {"name": "[Scenario] Retired Bandit", "extras": {"count": 1, "as": "Dust Bandit"},
+   "relations": {"Dust Bandits": 50}, "money": 1500,
+   "research": ["Beds", "Building Materials"],
+   "gear": [{"item": "Medium Backpack", "qty": 1}, {"item": "Leather Shirt", "qty": 1}],
+   "description": "You left the Dust Bandits on good terms. One of them came along."},
+
+  {"name": "[Scenario] Banished Hivers", "base": "The Hive Exile", "extras": {"count": 4},
+   "relations": {"Western Hive": 0}, "money": 500,
+   "gear": [{"item": "Large Backpack", "qty": 1}, {"item": "Building Material", "qty": 10},
+            {"item": "Iron Plates", "qty": 5}],
+   "description": "Five exiles with enough materials to start a base. The hive leaves you alone."},
+
+  {"name": "[Scenario] Bounty Hunter in Mongrel", "towns": ["Mongrel"], "money": 1000,
+   "stats": {"combat": 20},
+   "gear": [{"item": "Leather Shirt", "qty": 1}, {"item": "Hachigane", "qty": 1}],
+   "description": "Alone in Mongrel with a little armour. Mind the fog."},
+
+  {"name": "[Scenario] Thirty Nobodies", "base": "Nobodies", "extras": {"count": 25},
+   "description": "The Nobodies start, with thirty of them."},
+
+  {"name": "[Scenario] Left for Dead", "base": "Rock Bottom", "malnourished": true,
+   "injuries": {"Chest": -40, "Stomach": -40, "Right Leg": -60},
+   "description": "Rock Bottom, but hurt and starving as well."},
+
+  {"name": "[Scenario] Hated by Everyone", "relations_all": -50, "money": 2000,
+   "stats": {"combat": 20},
+   "description": "Every faction starts at -50 with you."},
+
+  {"name": "[Scenario] Head Start", "research": ["all"], "relations_all": 0, "money": 100000,
+   "stats": {"combat": 60, "strength": 60, "ranged": 60, "stealth": 60, "unarmed": 60},
+   "gear": [{"item": "Large Backpack", "qty": 1}, {"item": "Building Material", "qty": 20},
+            {"item": "Iron Plates", "qty": 20}],
+   "description": "A cheat start: every tech, high stats, plenty of cats and materials."},
+
+  {"name": "[Scenario] Martial Artist", "money": 200,
+   "stats": {"unarmed": 30, "strength": 15},
+   "gear": [{"item": "Martial Artist Bindings", "qty": 1}],
+   "description": "A farmer who trained with his fists. Not a master yet."},
+
+  {"name": "[Scenario] Noble on the Run", "towns": ["Heng"], "money": 50000, "stats": {"combat": 10},
+   "relations": {"United Cities": 30},
+   "description": "Tired of palace life. Poor gear, some training, a lot of cats."},
+
+  {"name": "[Scenario] Silver Tongue", "towns": ["Heng"], "money": 1500,
+   "stats": {"stealth": 30},
+   "relations": {"Black Dragon Ninjas": 60, "White Eyebrow Clan": -60},
+   "research": ["Beds", "Building Materials"],
+   "bounty": {"amount": 10000, "fuzz": 5000, "chance": 90, "factions": ["United Cities"]},
+   "description": "A rogue with friends among the Black Dragon Ninjas and, most likely, a bounty."},
+
+  {"name": "[Scenario] Pacifist Cult", "extras": {"min": 15, "max": 60}, "relations_all": 0, "money": 3000,
+   "description": "A large group that wants no trouble with anyone. 16 to 61 members."},
+
+  {"name": "[Scenario] Escaped Slave", "slave": true, "money": 0, "towns": ["Heng"],
+   "bounty": {"amount": 1000, "fuzz": 0, "chance": 100, "factions": ["United Cities"]},
+   "description": "Alone, marked as a slave, and the United Cities want you back."}
+]

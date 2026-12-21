@@ -1,0 +1,16 @@
+[
+  {"name": "[Recruit] Wanderer + Beep", "recruits": ["Beep"]},
+  {"name": "[Recruit] Wanderer + Ruka", "recruits": ["Ruka"]},
+  {"name": "[Recruit] Wanderer + Hamut", "recruits": ["Hamut"]},
+  {"name": "[Recruit] Wanderer + Agnu", "recruits": ["Agnu"]},
+  {"name": "[Recruit] Wanderer + Burn", "recruits": ["Burn"]},
+  {"name": "[Recruit] Wanderer + Ghost", "recruits": ["Ghost"]},
+  {"name": "[Recruit] Wanderer + Griffin", "recruits": ["Griffin"]},
+  {"name": "[Recruit] Wanderer + Kang", "recruits": ["Kang"]},
+  {"name": "[Recruit] Wanderer + Shryke", "recruits": ["Shryke"]},
+  {"name": "[Recruit] Wanderer + Lumi", "recruits": ["Lumi"]},
+  {"name": "[Recruit] Wanderer, Beep + 1 extra", "recruits": ["Beep"], "extras": {"count": 1}},
+  {"name": "[Recruit] Wanderer, Beep + 2 extras", "recruits": ["Beep"], "extras": {"count": 2}},
+  {"name": "[Recruit] Dream Team", "recruits": ["Beep", "Ruka", "Hamut", "Agnu", "Griffin"],
+   "description": "Skip the recruiting trips: five famous recruits from day one."}
+]

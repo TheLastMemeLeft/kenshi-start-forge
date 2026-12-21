@@ -1,0 +1,7 @@
+{"template": {"money": 1000},
+ "towns": ["The Hub", "Squin", "Stack", "Admag", "Heng", "Sho-Battai", "Stoat", "Bark", "Heft",
+           "Blister Hill", "Bad Teeth", "Mongrel", "Shark", "Clownsteady", "World's End",
+           "Black Scratch", "Spring", "Flats Lagoon", "Waystation", "Catun", "Brink", "Mud Town",
+           "Drifter's Last", "Port North", "Bast", "Hive Village", "Last Stand", "Trader's Edge",
+           "Stone Camp"],
+ "random": true}

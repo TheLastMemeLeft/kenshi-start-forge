@@ -1,0 +1,54 @@
+[
+  {"name": "[Theme] Shek Warband", "towns": ["Admag"], "money": 1500, "race": "Shek",
+   "extras": {"count": 3}, "relations": {"Shek Kingdom": 50},
+   "gear": [{"item": "Fragment Axe", "qty": 1}, {"item": "Basic First Aid Kit", "qty": 3}],
+   "description": "Four Shek looking for an honourable death, or at least a good fight."},
+
+  {"name": "[Theme] Hive Exiles", "base": "The Hive Exile", "money": 800, "race": "Hive Worker Drone",
+   "extras": {"count": 3}, "relations": {"Western Hive": 30},
+   "description": "A small band of drones cut off from the hive, learning to think for themselves."},
+
+  {"name": "[Theme] Trader Caravan", "towns": ["Stack"], "money": 20000, "difficulty": "Easy",
+   "style": "Trading RPG", "extras": {"count": 2},
+   "animals": [{"animal": "Pack Beast", "count": 2}],
+   "relations": {"Traders Guild": 40},
+   "gear": [{"item": "Traders Backpack Large", "qty": 1}],
+   "description": "Plenty of cats, two pack beasts and two hired hands. Buy low, sell high."},
+
+  {"name": "[Theme] Holy Nation Outlaws", "towns": ["Flats Lagoon"], "money": 1000,
+   "extras": {"count": 3}, "relations": {"The Holy Nation": -100, "Holy Nation Outlaws": 50},
+   "description": "Wanted by Okran's faithful. Hide with the outlaws in the swamps of Flats Lagoon."},
+
+  {"name": "[Theme] Cannibal Hunters with Beasts", "base": "The Cannibal Hunters",
+   "animals": [{"animal": "Pack Beast", "count": 1}, {"animal": "Garru", "count": 2}],
+   "description": "The Cannibal Hunters start, with a pack beast and two garru for the long hunts."},
+
+  {"name": "[Theme] Dog Pack", "money": 1000, "animals": [{"animal": "Bonedog", "count": 3}],
+   "description": "One wanderer and three bonedogs. They are very good dogs."},
+
+  {"name": "[Theme] Ninja Clan", "towns": ["Squin"], "money": 2000, "extras": {"count": 3},
+   "relations": {"Shinobi Thieves": 60},
+   "gear": [{"item": "Ninja Blade", "qty": 1}, {"item": "Small Thieves Backpack", "qty": 1}],
+   "description": "Four shadows with a friend in the Shinobi Thieves."},
+
+  {"name": "[Theme] Bounty Hunter Crew", "money": 3000, "extras": {"count": 2},
+   "gear": [{"item": "Tooth Pick", "qty": 1}, {"item": "Bolts [Regulars]", "qty": 2},
+            {"item": "Basic First Aid Kit", "qty": 2}],
+   "description": "Three hunters, one crossbow and a list of names."},
+
+  {"name": "[Theme] Mercenary Company", "towns": ["The Hub"], "money": 2000,
+   "extras": {"min": 4, "max": 6},
+   "gear": [{"item": "Heavy Polearm", "qty": 1}],
+   "description": "A rag-tag company of 5 to 7 sell-swords. Feeding them is your problem."},
+
+  {"name": "[Theme] Tech Hunter Expedition", "towns": ["Black Scratch"], "money": 3000,
+   "extras": {"count": 2}, "relations": {"Tech Hunters": 50},
+   "research": ["Beds", "Building Materials", "Ore Drill"],
+   "gear": [{"item": "Large Backpack", "qty": 1}],
+   "description": "Three explorers with Tech Hunter friends and a head start on research."},
+
+  {"name": "[Theme] Homesteaders", "base": "The Freedom Seekers",
+   "research": ["Beds", "Building Materials", "Ore Drill", "Hydroponics", "Cotton Farming"],
+   "animals": [{"animal": "Goat", "count": 2}],
+   "description": "The Freedom Seekers with a few techs already known and two goats."}
+]

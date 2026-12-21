@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+dist/
+my_starts.json
+my_starts.json.tmp
+*.zip

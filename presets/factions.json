@@ -1,0 +1,37 @@
+[
+  {"name": "[Faction] Holy Nation Paladin", "leader": "Paladin", "ally": "The Holy Nation",
+   "towns": ["Stack"], "money": 1250, "race": "Greenlander",
+   "description": "A paladin of Okran, posted to Stack. The Holy Nation's enemies are yours."},
+
+  {"name": "[Faction] Holy Nation Patrol", "leader": "High Paladin", "extras": {"count": 3, "as": "Paladin"},
+   "ally": "The Holy Nation", "towns": ["Blister Hill"], "money": 2000, "race": "Greenlander",
+   "description": "A High Paladin and three paladins on patrol out of Blister Hill."},
+
+  {"name": "[Faction] United Cities Samurai", "leader": "Samurai Sergeant", "extras": {"count": 2, "as": "Samurai"},
+   "ally": "United Cities", "towns": ["Heng"], "money": 2000,
+   "description": "A sergeant and two samurai in the Empire's service."},
+
+  {"name": "[Faction] Shek Kingdom Warrior", "leader": "Shek Warrior", "ally": "Shek Kingdom",
+   "towns": ["Admag"], "money": 800, "race": "Shek",
+   "description": "A warrior of the Shek Kingdom, starting in the capital."},
+
+  {"name": "[Faction] Tech Hunter", "leader": "Tech Hunter", "ally": "Tech Hunters",
+   "towns": ["World's End"], "money": 1500,
+   "description": "A Tech Hunter based at World's End."},
+
+  {"name": "[Faction] Anti-Slaver", "leader": "Anti-Slaver", "extras": {"count": 2},
+   "ally": "Anti-Slavers", "towns": ["Spring"], "money": 500,
+   "description": "Three Anti-Slavers. The United Cities and the slave traders want you dead."},
+
+  {"name": "[Faction] Flotsam Ninja", "leader": "Flotsam Ninja", "extras": {"count": 1},
+   "ally": "Flotsam Ninjas", "towns": ["Flotsam Village"], "money": 500,
+   "description": "Two Flotsam Ninjas, sworn enemies of the Holy Nation."},
+
+  {"name": "[Faction] Dust Bandit", "leader": "Dust Bandit", "extras": {"count": 4},
+   "ally": "Dust Bandits", "money": 100, "malnourished": true,
+   "description": "Five hungry Dust Bandits outside the Hub."},
+
+  {"name": "[Faction] Mercenary", "leader": "Mercenary Captain", "extras": {"count": 3, "as": "Mercenary"},
+   "ally": "Mercenary Guild", "towns": ["Squin"], "money": 3000,
+   "description": "A mercenary captain with three blades for hire."}
+]
