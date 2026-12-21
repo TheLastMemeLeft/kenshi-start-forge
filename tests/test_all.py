@@ -6,6 +6,7 @@ from startforge import gamedata, kmod, project, builder
 
 tmp = tempfile.mkdtemp(prefix="startforge-test-")
 project.MY_STARTS = os.path.join(tmp, "my_starts.json")
+project.ROOT = tmp  # the GUI build below writes to ROOT/dist; keep it out of the project
 ok = True
 def check(cond, msg):
     global ok
