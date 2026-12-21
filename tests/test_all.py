@@ -12,6 +12,11 @@ def check(cond, msg):
     print(("PASS " if cond else "FAIL ") + msg); ok &= bool(cond)
 
 db = gamedata.GameDB(gamedata.find_kenshi())
+def installed():
+    """State of the installed copy of the mod, if there is one (it may be there from normal use)."""
+    f = os.path.join(db.dir, "mods", project.MOD, project.MOD + ".mod")
+    return (os.path.getmtime(f), os.path.getsize(f)) if os.path.exists(f) else None
+before = installed()
 data = os.path.join(db.dir, "data")
 for f in gamedata.BASE_FILES:
     b = open(os.path.join(data, f), "rb").read()
@@ -83,7 +88,7 @@ check(a.save(), "GUI save validates and writes my_starts.json")
 a.inc.set(True)
 built = a.build()
 check(built and os.path.exists(built), "GUI build writes the mod")
-check(not os.path.exists(os.path.join(db.dir, "mods", project.MOD)), "nothing installed into the game folder")
+check(installed() == before, "nothing written into the game folder")
 root.destroy()
 print("ALL PASS" if ok else "SOME FAILED")
 sys.exit(0 if ok else 1)
