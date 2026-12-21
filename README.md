@@ -53,6 +53,7 @@ A themed start in game:
 ## Download
 - **GitHub:** [latest release](https://github.com/TheLastMemeLeft/kenshi-start-forge/releases/latest). The zip holds the preset pack as a ready-to-use mod. Unzip it into `Kenshi\mods\`, tick **StartForge** in the launcher's Mods tab, and pick a start in New Game.
 - **Nexus Mods:** [Start Forge - Custom Game Starts](https://www.nexusmods.com/kenshi/mods/2360)
+- **Steam Workshop:** [Start Forge - Custom Game Starts](https://steamcommunity.com/sharedfiles/filedetails/?id=3860180030). Subscribe and the preset pack installs itself.
 
 To make your own starts, get the source (the green **Code** button, then **Download ZIP**) and follow [Install](#install).
 
